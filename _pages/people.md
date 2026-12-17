@@ -8,7 +8,7 @@ permalink: /people/
 
 ## Ms Hasnae El Yabany
 
-<img src="/assets/images/Hasnae_El_Yabany.png" alt="Hasnae_El_Yabany" style="width: 350px; object-fit: cover;">
+<img src="/assets/images/Hasnae_El_Yabany.png" alt="Hasnae_El_Yabany" style="width: 400px; object-fit: cover;">
 
 **Ms Hasnae El Yabany** is a PhD candidate at the Holobiont Systems Biology Lab, African Genome Center, Mohammed VI Polytechnic University (UM6P), Morocco. Her research focuses on microbial community assembly and interactions within host-associated systems, with particular interest in how microbiomes contribute to the resilience and adaptive capacity of metaorganisms under environmental stress.
 
