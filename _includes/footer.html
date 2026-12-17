@@ -14,21 +14,23 @@
   }
 
   /* 메인 로고 (AGC): 둥근 흰 배경 칩 */
-  .footer-logo {
-    height: 150px;
-    width: auto;
-    background: white;
-    padding: 10px 14px;
-    border-radius: 8px;
-    box-sizing: border-box;
-  }
+.footer-logo {
+  height: 150px;
+  width: auto;
+  max-width: 200px;          /* ← 추가: AGC 로고 최대 폭 제한 */
+  background: white;
+  padding: 10px 14px;
+  border-radius: 8px;
+  box-sizing: border-box;
+}   
 
   /* 파트너 로고 그룹: UM6P + UNIL */
-  .partner-group {
-    display: flex;
-    align-items: center;
-    gap: 0.75rem;
-  }
+.partner-group {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 0;              /* ← 추가 */
+}   
 
   /* 파트너 로고 (UNIL): 기준 크기 */
   .footer-logo--partner {
