@@ -20,7 +20,7 @@ She is particularly fascinated by how living organisms and subtle changes in env
 
 ## Ms Marwa Bejjaj
 
-<img src="/assets/images/people/Marwa_Bejjaj.PNG" alt="Marwa_Bejjaj" style="width: 300px; object-fit: cover;">
+<img src="/assets/images/Marwa_Bejjaj.png" alt="Marwa_Bejjaj" style="width: 350px; object-fit: cover;">
 
 **Ms Marwa Bejjaj** is a PhD candidate at the Holobiont Systems Biology Lab, African Genome Center, Mohammed VI Polytechnic University (UM6P), Morocco. Her research focuses on microbial community coalescence in plant-associated systems, investigating how interactions between distinct microbial communities influence microbiome assembly, stability, and the persistence of beneficial functions.
 
