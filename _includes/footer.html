@@ -51,25 +51,18 @@
     box-sizing: border-box;
   }
 
-  @media (max-width: 600px) {
-    .footer-logo {
-      height: 90px;
-    }
-    .footer-logo--partner {
-      height: 45px;
-    }
-    .footer-logo--um6p {
-      height: 70px;
-    }
-    .partner-group {
-      gap: 0.5rem;
-    }
-    .footer-content {
-      flex-direction: column;
-      text-align: center;
-      gap: 1.5rem;
-    }
+ @media (max-width: 600px) {
+  .footer-logo {
+    max-height: 90px;
+    max-width: 140px;
   }
+  .footer-logo--partner {
+    max-height: 45px;
+  }
+  .footer-logo--um6p {
+    max-height: 70px;
+  }
+}   
 </style>
 
 <footer class="site-footer">
